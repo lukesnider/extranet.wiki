@@ -1,0 +1,1 @@
+Run artisan migrate and artisan db:seed
