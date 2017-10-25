@@ -1,1 +1,1 @@
-Welcome to the extranet wiki!
+Wiki for all things Extranet.
